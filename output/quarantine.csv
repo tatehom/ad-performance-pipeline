@@ -1,0 +1,5 @@
+report_date,campaign_id,region,impressions,clicks,spend,conversions,source_file,reason
+2026-10-11,C999,West,19309,133,324.77,4,ad_performance_20261011.csv,campaign_id not in campaigns.csv
+2026-10-11,C999,Central,95959,2316,5743.01,34,ad_performance_20261011.csv,campaign_id not in campaigns.csv
+2026-10-11,C999,East,40276,966,1644.70,40,ad_performance_20261011.csv,campaign_id not in campaigns.csv
+2026-10-11,C999,South,58205,269,434.14,0,ad_performance_20261011.csv,campaign_id not in campaigns.csv
